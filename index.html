@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stress-Proof | Personal Summary</title>
+    <title>Stress-Proof | The Biological Blueprint</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -12,6 +12,7 @@
             --text-color: #1e293b;
             --card-bg: #ffffff;
             --border-radius: 12px;
+            --soft-green: #ecf3f0;
         }
 
         body {
@@ -24,7 +25,7 @@
         }
 
         .container {
-            max-width: 800px;
+            max-width: 850px;
             margin: 0 auto;
         }
 
@@ -37,6 +38,7 @@
             font-weight: 600;
             color: var(--accent-color);
             margin-bottom: 10px;
+            letter-spacing: -1px;
         }
 
         .subtitle {
@@ -46,39 +48,53 @@
 
         .card {
             background: var(--card-bg);
-            padding: 30px;
+            padding: 35px;
             border-radius: var(--border-radius);
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
             margin-bottom: 30px;
+            border: 1px solid #e2e8f0;
         }
 
         h2 {
-            border-bottom: 2px solid #ecf3f0;
+            border-bottom: 2px solid var(--soft-green);
             padding-bottom: 10px;
             color: var(--accent-color);
+            font-size: 1.5rem;
         }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
+        h3 {
+            color: #475569;
+            margin-top: 25px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
-        th, td {
-            text-align: left;
-            padding: 12px;
-            border-bottom: 1px solid #e2e8f0;
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
         }
 
-        th {
-            background-color: #f1f5f9;
-            font-weight: 600;
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
         }
 
         .checklist-item {
             display: flex;
             align-items: center;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
+            padding: 8px;
+            background: #f1f5f9;
+            border-radius: 6px;
         }
 
         .checklist-item input {
@@ -86,21 +102,35 @@
             accent-color: var(--accent-color);
             width: 18px;
             height: 18px;
-        }
-
-        footer {
-            text-align: center;
-            font-size: 0.9rem;
-            color: #94a3b8;
-            margin-top: 50px;
+            cursor: pointer;
         }
 
         blockquote {
             border-left: 4px solid var(--accent-color);
-            padding-left: 20px;
+            padding: 10px 20px;
             margin: 20px 0;
-            font-weight: 400;
-            color: #475569;
+            background: var(--soft-green);
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--soft-green);
+            color: var(--accent-color);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+            margin-top: 60px;
+            padding-bottom: 40px;
         }
     </style>
 </head>
@@ -109,63 +139,65 @@
 <div class="container">
     <header>
         <h1>🛡️ Stress-Proof</h1>
-        <p class="subtitle">A biological blueprint for a resilient mind (Mithu Storoni)</p>
+        <p class="subtitle">Personal Summary & Biological Protocols</p>
     </header>
 
     <section class="card">
-        <h2>🚀 The Resilience Pillars</h2>
-        <p>Instead of avoiding stress, we reprogram our biological response to it.</p>
+        <span class="tag">Pillar 01</span>
+        <h2>🧠 Emotional Regulation</h2>
+        <p>Taming the amygdala and strengthening the prefrontal cortex.</p>
         <ul>
-            <li><strong>Labeling:</strong> Naming an emotion switches activity from the amygdala to the prefrontal cortex.</li>
-            <li><strong>Reframing:</strong> Seeing "stress" as "excitement" or "fuel" for a challenge.</li>
-            <li><strong>Micro-Breaks:</strong> Restoring focus every 90 minutes.</li>
+            <li><strong>Labeling:</strong> Verbally naming an emotion (e.g., "I feel anxious") reduces the physiological "heat" of the feeling.</li>
+            <li><strong>Reframing:</strong> Shift your perspective from <em>Threat</em> (I am in danger) to <em>Challenge</em> (I am being tested).</li>
+            <li><strong>Awe:</strong> Seek moments that make you feel small. It shrinks the "self-focused" stress narrative.</li>
         </ul>
     </section>
 
     <section class="card">
-        <h2>🛠️ Daily Protocol</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Habit</th>
-                    <th>Biological Benefit</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Morning Sunlight</td>
-                    <td>Anchors circadian rhythm & improves sleep.</td>
-                </tr>
-                <tr>
-                    <td>Rhythmic Movement</td>
-                    <td>Lowers cortisol & clears mental fog.</td>
-                </tr>
-                <tr>
-                    <td>Monotasking</td>
-                    <td>Reduces switch-cost anxiety.</td>
-                </tr>
-            </tbody>
-        </table>
+        <span class="tag">Pillar 02</span>
+        <h2>🧬 Biological Anchoring</h2>
+        <p>Using physical levers to stabilize your internal chemistry.</p>
+        <div class="grid">
+            <div>
+                <h3>Light & Sleep</h3>
+                <ul>
+                    <li>15 mins of direct morning sun.</li>
+                    <li>Cool, dark room for recovery.</li>
+                    <li>Consistent wake-up times.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Nutrition & Movement</h3>
+                <ul>
+                    <li><strong>Omega-3s:</strong> To fight brain inflammation.</li>
+                    <li><strong>Glucose Control:</strong> Prevent spikes that mimic stress.</li>
+                    <li><strong>Rhythmic Motion:</strong> Walking or swimming.</li>
+                </ul>
+            </div>
+        </div>
     </section>
 
     <section class="card">
-        <h2>✅ Today's Checklist</h2>
-        <div class="checklist-item"><input type="checkbox"> 15 mins morning sun</div>
-        <div class="checklist-item"><input type="checkbox"> Label 1 difficult emotion</div>
-        <div class="checklist-item"><input type="checkbox"> 20-minute nature walk</div>
-        <div class="checklist-item"><input type="checkbox"> Screen-free hour before bed</div>
+        <span class="tag">Pillar 03</span>
+        <h2>🛡️ Cognitive Shielding</h2>
+        <p>Protecting your focus to prevent chronic mental fatigue.</p>
+        <ul>
+            <li><strong>Monotasking:</strong> Multitasking is a biological stressor. Do one thing at a time.</li>
+            <li><strong>Flow State:</strong> High-challenge, high-skill hobbies "block" ruminative thoughts.</li>
+            <li><strong>The Tetris Effect:</strong> Use visual puzzles (like Tetris) after a stressful event to prevent intrusive memories.</li>
+            <li><strong>The "Off" Switch:</strong> A physical ritual (changing clothes, a specific song) to end the stress cycle.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>✅ Daily Resilience Protocol</h2>
+        <div class="checklist-item"><input type="checkbox"> <strong>Morning:</strong> Sun exposure + high protein breakfast.</div>
+        <div class="checklist-item"><input type="checkbox"> <strong>Work:</strong> Monotask + "Label" one difficult emotion.</div>
+        <div class="checklist-item"><input type="checkbox"> <strong>Afternoon:</strong> 20-minute nature walk (Green time).</div>
+        <div class="checklist-item"><input type="checkbox"> <strong>Evening:</strong> Digital sunset + "Off Switch" ritual.</div>
     </section>
 
     <section class="card">
         <blockquote>
-            "Stress is not the event itself, but your biological reaction to it. You can train your brain to recover faster."
+            "Stress is not the event itself, but your biological reaction to it. You can train your brain to recover faster and remain calmer under pressure."
         </blockquote>
-    </section>
-
-    <footer>
-        Built for personal growth • 2026 Resilience Hub
-    </footer>
-</div>
-
-</body>
-</html>
